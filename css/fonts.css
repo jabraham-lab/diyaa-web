@@ -1,0 +1,18 @@
+/* Self-hosted fonts. Bebas Neue and Noto Kufi Arabic match the faces used on the packs. */
+@font-face{font-family:"Gothic A1";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/gothic-a1-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Gothic A1";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/gothic-a1-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Gothic A1";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/gothic-a1-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Gothic A1";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/gothic-a1-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Gothic A1";font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/gothic-a1-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Bebas Neue";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/bebas-neue-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Yeseva One";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/yeseva-one-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Noto Kufi Arabic";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/noto-kufi-arabic-arabic-400-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Noto Kufi Arabic";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/noto-kufi-arabic-arabic-600-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:"Noto Kufi Arabic";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/noto-kufi-arabic-arabic-700-normal.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+
+:root{
+  --font-gothic:"Gothic A1",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-bebas:"Bebas Neue","Arial Narrow",sans-serif;
+  --font-yeseva:"Yeseva One",Georgia,serif;
+  --font-cairo:"Noto Kufi Arabic","Gothic A1",sans-serif;
+}
