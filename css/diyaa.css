@@ -471,3 +471,7 @@ main>section.trade{background:var(--ink-deep);padding-top:0}
 .cat-brand-link{font-weight:800;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:899px){.sihhi-grid{grid-template-columns:1fr;gap:2.2rem}}
 .sihhi{background:#eef2e3}
+
+.sihhi-cuts-h{margin-top:1.5rem;font-size:.8rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.sihhi-cuts{margin-top:.7rem}
+.sihhi-cuts li{font-size:.8rem;padding:.3em .85em}
